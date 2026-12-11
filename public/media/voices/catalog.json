@@ -1,0 +1,34 @@
+{
+  "voices": {
+    "sarah": {
+      "name": "Sarah",
+      "accent": "Amerika",
+      "id": "EXAVITQu4vr4xnSDxMaL"
+    },
+    "george": {
+      "name": "George",
+      "accent": "Britaniya",
+      "id": "JBFqnCBsd6RMkjVDRZzb"
+    },
+    "charlie": {
+      "name": "Charlie",
+      "accent": "Avstraliya",
+      "id": "IKne3meq5aSn9XLyUdCD"
+    }
+  },
+  "prompts": {
+    "neighbourhood-opening": "What do you like about living here?",
+    "neighbourhood-follow": "Where would you take a visitor on their first afternoon?",
+    "journey-opening": "Where did you go, who did you travel with, and why was the journey memorable?",
+    "journey-follow": "How do you think travelling with a friend changes the experience?",
+    "debate-opening": "Should cities spend more on public transport or on roads? Explain your priority.",
+    "debate-follow": "What would you say to someone who lives far from the nearest bus stop?",
+    "ielts-part-1": "Interview about home town or village, local jobs and accommodation.",
+    "ielts-part-2": "A personally important possession, its history and meaning.",
+    "ielts-part-3": "Changing social status and purchases influenced by advertising.",
+    "multi-part-1": "Answer three questions about a best friend, the country where you live and free-time interests. Allow about 30 seconds per response.",
+    "multi-part-2": "Compare the two photographs on page 3 (45 seconds). Discuss benefits of walking compared with driving and reasons people own a car (30 seconds for each follow-up).",
+    "multi-part-3": "Discuss an important decision you made, its impact on you and the factors that influence decision-making generally. One minute preparation and up to two minutes for the combined response.",
+    "multi-part-4": "Consider the public-policy proposition on civilian gun carrying from the original page in a general non-operational civic discussion. Present arguments on both sides using the published points, and explain your conclusion. Allow one minute for preparation and two minutes to speak."
+  }
+}

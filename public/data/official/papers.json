@@ -1,0 +1,370 @@
+{
+  "academic": {
+    "listening": {
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/listening",
+      "locator": "Listening Sample Task: Note Completion — pre-owned furniture",
+      "count": 7,
+      "answerDigests": [
+        [
+          "a97b0931730e83fbf9284ff00a4c5f7a4eef2189dddb89319a6dfa5871e28923"
+        ],
+        [
+          "7332b38d133c2a8d4e2f0485a9e1c711be77b8803079f99f8bb2e0ed604221ab",
+          "777ca2587716ddd5ef8de7b2ebe95aa95727eaef8a9ff8b4174bd214b53f93ee"
+        ],
+        [
+          "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+          "04efaf080f5a3e74e1c29d1ca6a48569382cbbcd324e8d59d2b83ef21c039f00"
+        ],
+        [
+          "ba4788b226aa8dc2e6dc74248bb9f618cfa8c959e0c26c147be48f6839a0b088"
+        ],
+        [
+          "53bc5c9386ea143b4bebb956bbd73f8e364c8ec03dffbf4941466362bc06df51"
+        ],
+        [
+          "2997819b7e0164a1374e622a9847f26e07c5152823f1f15f787af81796b3c788",
+          "d10ffbe124a9460370862f082086109ad4d9f678b6d8c542c42e3cff5819b92a",
+          "518c8fd372992ed95e881084fe19a011188c15f69a9cfcf4e5bb935b9965be72",
+          "9b8a48b55d56d3fc1c075d8b833e361772965836a3a975fa1305b365a5c5a9ab"
+        ],
+        [
+          "0c030586945fe504b604ecc2e875c38ede400cd5cd73da9730302162e6b02c6f"
+        ]
+      ]
+    },
+    "reading": {
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/reading",
+      "locator": "Reading Sample Task: Identifying Information (True / False / Not Given) — Marie Curie",
+      "count": 3,
+      "answerDigests": [
+        [
+          "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+        ],
+        [
+          "4ef5395ccb8e0fab2bcaa122580567b860c3e7eef78659c0358698df3e714023"
+        ],
+        [
+          "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        ]
+      ]
+    },
+    "writing": {
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/writing",
+      "locator": "Paper-Based Sample Tests · Writing Sample Tasks Sheet · 2023 · PDF",
+      "tasks": [
+        {
+          "part": "1",
+          "page": 5,
+          "locator": "Task 1C",
+          "minWords": 150,
+          "weight": 1,
+          "gradingContext": "Outline the illustrated brick-making process. Check the sequence and inputs, machinery, shaping, heat treatment and delivery. Verify exact details from the source figure."
+        },
+        {
+          "part": "2",
+          "page": 6,
+          "locator": "Task 2A",
+          "minWords": 250,
+          "weight": 2,
+          "gradingContext": "A position on whether growing up with less money prepares children better for adulthood, supported with reasons and examples."
+        }
+      ]
+    },
+    "speaking": {
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/speaking",
+      "locator": "Speaking sample tasks · 2023 · PDF",
+      "tasks": [
+        {
+          "part": "1",
+          "page": 3,
+          "locator": "Examiner Frame, questions 1–8",
+          "gradingContext": "Interview about home town or village, local jobs and accommodation."
+        },
+        {
+          "part": "2",
+          "page": 5,
+          "locator": "Individual Long Turn, candidate task card and rounding-off",
+          "gradingContext": "A personally important possession, its history and meaning."
+        },
+        {
+          "part": "3",
+          "page": 6,
+          "locator": "Two-way Discussion, Examiner Frame, questions 1–3",
+          "gradingContext": "Changing social status and purchases influenced by advertising."
+        }
+      ]
+    },
+    "name": "IELTS Academic",
+    "provider": "British Council",
+    "version": "bc-samples-2023-v1"
+  },
+  "general": {
+    "listening": {
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/listening",
+      "locator": "Listening Sample Task: Note Completion — pre-owned furniture",
+      "count": 7,
+      "answerDigests": [
+        [
+          "a97b0931730e83fbf9284ff00a4c5f7a4eef2189dddb89319a6dfa5871e28923"
+        ],
+        [
+          "7332b38d133c2a8d4e2f0485a9e1c711be77b8803079f99f8bb2e0ed604221ab",
+          "777ca2587716ddd5ef8de7b2ebe95aa95727eaef8a9ff8b4174bd214b53f93ee"
+        ],
+        [
+          "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+          "04efaf080f5a3e74e1c29d1ca6a48569382cbbcd324e8d59d2b83ef21c039f00"
+        ],
+        [
+          "ba4788b226aa8dc2e6dc74248bb9f618cfa8c959e0c26c147be48f6839a0b088"
+        ],
+        [
+          "53bc5c9386ea143b4bebb956bbd73f8e364c8ec03dffbf4941466362bc06df51"
+        ],
+        [
+          "2997819b7e0164a1374e622a9847f26e07c5152823f1f15f787af81796b3c788",
+          "d10ffbe124a9460370862f082086109ad4d9f678b6d8c542c42e3cff5819b92a",
+          "518c8fd372992ed95e881084fe19a011188c15f69a9cfcf4e5bb935b9965be72",
+          "9b8a48b55d56d3fc1c075d8b833e361772965836a3a975fa1305b365a5c5a9ab"
+        ],
+        [
+          "0c030586945fe504b604ecc2e875c38ede400cd5cd73da9730302162e6b02c6f"
+        ]
+      ]
+    },
+    "reading": {
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/general-training/reading",
+      "locator": "True/False/Not Given — General Training sample task identifying information",
+      "count": 6,
+      "answerDigests": [
+        [
+          "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        ],
+        [
+          "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        ],
+        [
+          "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        ],
+        [
+          "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        ],
+        [
+          "4ef5395ccb8e0fab2bcaa122580567b860c3e7eef78659c0358698df3e714023"
+        ],
+        [
+          "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+        ]
+      ]
+    },
+    "writing": {
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/general-training/writing",
+      "locator": "Paper-Based Sample Tests · Writing Sample Tasks Sheet · 2023 · PDF",
+      "tasks": [
+        {
+          "part": "1",
+          "page": 3,
+          "locator": "Task 1A",
+          "minWords": 150,
+          "weight": 1,
+          "gradingContext": "Letter to the college accommodation officer covering shared living arrangements, difficulties studying and a housing preference."
+        },
+        {
+          "part": "2",
+          "page": 5,
+          "locator": "Task 2A",
+          "minWords": 250,
+          "weight": 2,
+          "gradingContext": "Essay on how the cost of residential care for older people in Britain should be allocated between families and government."
+        }
+      ]
+    },
+    "speaking": {
+      "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/speaking",
+      "locator": "Speaking sample tasks · 2023 · PDF",
+      "tasks": [
+        {
+          "part": "1",
+          "page": 3,
+          "locator": "Examiner Frame, questions 1–8",
+          "gradingContext": "Interview about home town or village, local jobs and accommodation."
+        },
+        {
+          "part": "2",
+          "page": 5,
+          "locator": "Individual Long Turn, candidate task card and rounding-off",
+          "gradingContext": "A personally important possession, its history and meaning."
+        },
+        {
+          "part": "3",
+          "page": 6,
+          "locator": "Two-way Discussion, Examiner Frame, questions 1–3",
+          "gradingContext": "Changing social status and purchases influenced by advertising."
+        }
+      ]
+    },
+    "name": "IELTS General Training",
+    "provider": "British Council",
+    "version": "bc-samples-2023-v1"
+  },
+  "multi": {
+    "name": "CEFR Multilevel",
+    "provider": "UZBMB",
+    "version": "uz-en-v1-2025",
+    "listening": {
+      "url": "https://gov.uz/oz/uzbmb/sections/view/49518",
+      "locator": "2 · Ingliz tili Multilevel → Ingliz_Multi_V1.zip → LISTENING PAPER",
+      "archive": "https://uzbmb.uz/upload/file/chet_tili/test_namuna/Ingliz_Multi_V1.zip",
+      "count": 35,
+      "numbering": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "paperId": "Ingliz_Multi_V1",
+      "keyStatus": "publisher_file_unavailable",
+      "answerDigests": null
+    },
+    "reading": {
+      "url": "https://gov.uz/oz/uzbmb/sections/view/49518",
+      "locator": "2 · Ingliz tili Multilevel → Ingliz_Multi_V1.zip → READING PAPER",
+      "archive": "https://uzbmb.uz/upload/file/chet_tili/test_namuna/Ingliz_Multi_V1.zip",
+      "count": 35,
+      "numbering": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "paperId": "Ingliz_Multi_V1",
+      "keyStatus": "publisher_file_unavailable",
+      "answerDigests": null
+    },
+    "writing": {
+      "url": "https://gov.uz/oz/uzbmb/sections/view/49518",
+      "locator": "1 · Yozma ish yangi formati namunasi → INGLIZ TILI.pdf, 1-bet",
+      "archive": "https://api-portal.gov.uz/uploads/165/2025/10/13/5a2f6c1e-345c-2d5c-bee2-ad0d7765e2c0_media_.rar",
+      "rubric": "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf",
+      "tasks": [
+        {
+          "part": "1.1",
+          "page": 1,
+          "locator": "Fitness club · informal email to a friend",
+          "target": "About 50 words",
+          "gradingContext": "A fitness club will close for one month from next Monday for repairs and new equipment. Email a friend who also belongs to the club. Express your reaction and say what management should do, considering improvements or temporary activities. Assess informal register and communicative effectiveness."
+        },
+        {
+          "part": "1.2",
+          "page": 1,
+          "locator": "Fitness club · formal email to the manager",
+          "minWords": 120,
+          "maxWords": 150,
+          "gradingContext": "The same fitness club closure. Email its manager expressing how you feel and recommending action, for example alternatives during closure or improvements. Assess respect for audience, purpose, coherence and development."
+        },
+        {
+          "part": "2",
+          "page": 1,
+          "locator": "Language-learning forum · cities and towns",
+          "minWords": 180,
+          "maxWords": 200,
+          "gradingContext": "In a forum for language learners, discuss whether living in a large city or small town is preferable. Support an opinion using reasons and examples."
+        }
+      ]
+    },
+    "speaking": {
+      "url": "https://gov.uz/oz/uzbmb/sections/view/49531",
+      "locator": "3 · Gapirish ko‘nikmasini baholashning yangi formati → PDF, 2–5-betlar",
+      "paper": "https://uzbmb.uz/upload/file/pdf/phone/Speaking_format.pdf",
+      "tasks": [
+        {
+          "part": "1.1",
+          "page": 2,
+          "locator": "Daily life · three questions",
+          "gradingContext": "Answer three questions about a best friend, the country where you live and free-time interests. Allow about 30 seconds per response."
+        },
+        {
+          "part": "1.2",
+          "page": 3,
+          "locator": "Photographs · driver and pedestrians",
+          "gradingContext": "Compare the two photographs on page 3 (45 seconds). Discuss benefits of walking compared with driving and reasons people own a car (30 seconds for each follow-up)."
+        },
+        {
+          "part": "2",
+          "page": 4,
+          "locator": "A critical decision",
+          "gradingContext": "Discuss an important decision you made, its impact on you and the factors that influence decision-making generally. One minute preparation and up to two minutes for the combined response."
+        },
+        {
+          "part": "3",
+          "page": 5,
+          "locator": "Public policy discussion · evidence on each side",
+          "gradingContext": "Consider the public-policy proposition on civilian gun carrying from the original page in a general non-operational civic discussion. Present arguments on both sides using the published points, and explain your conclusion. Allow one minute for preparation and two minutes to speak."
+        }
+      ]
+    }
+  }
+}
