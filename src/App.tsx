@@ -75,7 +75,7 @@ export default function App() {
     void useServerConfig.getState().load()
   }, [])
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '') || undefined}>
       <Suspense fallback={<Loading />}>
         <Routes>
           <Route element={<PublicShell />}>
