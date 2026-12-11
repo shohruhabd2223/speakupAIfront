@@ -1,4 +1,5 @@
 import type { L10n } from './lessons'
+import { asset } from '@/lib/asset'
 
 const british = 'https://takeielts.britishcouncil.org'
 const practice = british + '/prepare/ielts-free-practice-mock-tests/'
@@ -39,7 +40,7 @@ const listening: Guide = {
   summary: { uz: 'Savollarni oldindan o‘qing. Xabarda ikkita xona yoki vaqt aytilsa, qaysi biri oxirida tasdiqlanganini yozib oling.', ru: 'Читайте вопросы заранее. Если звучат два варианта комнаты или времени, запишите тот, что подтверждён в конце.', en: 'Read the questions in advance. If two rooms or times are mentioned, note the one confirmed at the end.' },
   sources: [bc({ uz: 'British Council · Listening audio va javoblar', ru: 'British Council · аудио и ответы Listening', en: 'British Council · Listening audio and answers' }, 'academic/listening')],
   task: 'A visit to the seed library',
-  audio: '/media/guides/guide-ielts.mp3',
+  audio: asset('media/guides/guide-ielts.mp3'),
   text: 'This is a message for everyone joining the city seed library tour. Your ticket says to meet in Room Fourteen. That room is being painted, so go straight to Room Eighteen instead. Please bring your own pencil to label the seed packets. The library will provide the envelopes. The tour begins at a quarter past two.',
   questions: [
     { question: 'Which room should visitors go to?', choices: ['Room 14', 'Room 18', 'Room 40'], correct: 1, explanation: { uz: 'Chiptada 14-xona ko‘rsatilgan, ammo ta’mirlash sababli guruh 18-xonada yig‘iladi.', ru: 'В билете указана комната 14, но из-за ремонта группа собирается в комнате 18.', en: 'The ticket says Room 14, but because of painting the group meets in Room 18.' } },
@@ -125,7 +126,7 @@ const multiListening: Guide = {
   summary: { uz: 'Birinchi tinglashda vaziyatni aniqlang. Ikkinchisida kimga, qayerga yoki qachon degan savolga javob beruvchi so‘zlarni tekshiring.', ru: 'При первом прослушивании поймите ситуацию. При втором проверьте слова, отвечающие на «кому», «куда», «когда».', en: 'On the first listen, get the situation. On the second, check the words that answer who, where or when.' },
   sources: [format, sample],
   task: 'Saturday at Riverside Library',
-  audio: '/media/guides/guide-cefr.mp3',
+  audio: asset('media/guides/guide-cefr.mp3'),
   text: 'Welcome to Riverside Library. On Saturday, the board game group meets upstairs in the Green Room at eleven. If you have never played before, arrive ten minutes earlier for a short lesson. You do not need to buy a game. The club has several sets, but please bring a notebook to keep your scores.',
   questions: [
     { question: 'Where does the club meet?', choices: ['At the main desk', 'In the garden', 'In the Green Room'], correct: 2, explanation: { uz: 'E’londa yuqori qavatdagi Green Room aniq aytilgan.', ru: 'В объявлении прямо названа Green Room наверху.', en: 'The announcement names the Green Room upstairs.' } },
