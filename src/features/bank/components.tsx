@@ -10,6 +10,7 @@ import { wordCount } from '@/lib/text'
 import { toast } from '@/components/ui/toast'
 import { errorMessage } from '@/lib/errors'
 import { clip, toWav } from '@/lib/media'
+import { asset } from '@/lib/asset'
 
 const paragraphs = (text?: string) =>
   String(text ?? '')
@@ -39,7 +40,7 @@ function Diagram({ g }: { g: BankGroup }) {
   return (
     <figure className="chart">
       <figcaption lang="en">{d.caption}</figcaption>
-      <img src={`/media/bank/charts/${g.id}.png`} alt={d.caption} loading="lazy" />
+      <img src={asset(`media/bank/charts/${g.id}.png`)} alt={d.caption} loading="lazy" />
       <details>
         <summary>{t('bank.tableDetails')}</summary>
         {table}
@@ -53,7 +54,7 @@ export function Stimulus({ g, mode, plays = 0, onPlay }: { g: BankGroup; mode: '
   const audio = useRef<HTMLAudioElement>(null)
   const [playing, setPlaying] = useState(false)
   const limit = playLimit(g.track)
-  const src = `/media/bank/audio/${g.id}.opus`
+  const src = asset(`media/bank/audio/${g.id}.opus`)
 
   function playLimited() {
     const a = audio.current
@@ -102,7 +103,7 @@ export function Stimulus({ g, mode, plays = 0, onPlay }: { g: BankGroup; mode: '
             const tag = g.scene?.right ? (i ? 'b' : 'a') : 'cue'
             return (
               <figure key={tag}>
-                <img width={510} height={340} loading="lazy" src={`/media/bank/scenes/${pad(g.set)}-${tag}.webp`} alt={alt} />
+                <img width={510} height={340} loading="lazy" src={asset(`media/bank/scenes/${pad(g.set)}-${tag}.webp`)} alt={alt} />
                 <figcaption>{g.scene?.right ? t('bank.picture', { n: i ? 'B' : 'A' }) : t('bank.cue')}</figcaption>
               </figure>
             )
