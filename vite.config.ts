@@ -8,6 +8,8 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
   const backend = env.VITE_BACKEND_ORIGIN || 'http://127.0.0.1:8010'
   return {
+    // GitHub Pages serves the app from /<repo>/: the build sets VITE_BASE (see .github/workflows/pages.yml)
+    base: env.VITE_BASE || '/',
     plugins: [react()],
     resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
     server: {
