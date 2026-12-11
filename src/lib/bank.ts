@@ -1,5 +1,6 @@
 import type { AiReview, Track } from '@/api/types'
 import { normalAnswer, wordCount } from './text'
+import { asset } from './asset'
 
 export type Skill = 'listening' | 'reading' | 'writing' | 'speaking'
 export type Edition = 'academic' | 'general' | 'multi'
@@ -57,7 +58,7 @@ const cache = new Map<Track, Promise<BankData>>()
 export function loadBank(track: Track): Promise<BankData> {
   let pending = cache.get(track)
   if (!pending) {
-    pending = fetch(`/data/bank/${track.toLowerCase()}.json`)
+    pending = fetch(asset(`data/bank/${track.toLowerCase()}.json`))
       .then((r) => {
         if (!r.ok) throw new Error('bank_load')
         return r.json() as Promise<BankGroup[]>
