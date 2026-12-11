@@ -10,6 +10,7 @@ import { useRequiredUser } from '@/store/session'
 import { emptyProgress } from '@/store/progress'
 import { nextLessonIndex, todayTasks } from '../plan/tasks'
 import type { Lang } from '@/api/types'
+import { asset } from '@/lib/asset'
 
 const WEEKLY_TARGET_MIN = 60
 
@@ -38,7 +39,7 @@ export default function Home() {
       {api.mode === 'mock' ? <Banner tone="brand" title={t('common.demoMode')}>{t('common.demoModeHint')}</Banner> : null}
 
       <section className="hero">
-        <img className="hero-art" src="/images/studio.webp" alt="" width={768} height={512} />
+        <img className="hero-art" src={asset('images/studio.webp')} alt="" width={768} height={512} />
         <div className="hero-copy">
           <p className="eyebrow">{f.weekday(new Date())}, {f.date(new Date())}</p>
           <h1>{t(`home.greeting.${greeting}`, { name: user.name })}</h1>
