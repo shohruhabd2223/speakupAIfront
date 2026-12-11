@@ -15,6 +15,7 @@ import { logActivity, progress, useProgress, type OfficialAttempt, type Official
 import { usePrefs } from '@/store/prefs'
 import { EDITION_NAMES } from './Exams'
 import { errorMessage } from '@/lib/errors'
+import { asset } from '@/lib/asset'
 
 interface Objective { url: string; locator: string; count: number; answerDigests: string[][] | null; archive?: string; paperId?: string }
 interface OpenTask { part: string; page: number; locator: string; minWords?: number; maxWords?: number; weight?: number; gradingContext: string }
@@ -30,7 +31,7 @@ interface Paper {
 
 const SKILLS: OfficialSkill[] = ['listening', 'reading', 'writing', 'speaking']
 let papersCache: Promise<Record<Edition, Paper>> | null = null
-const loadPapers = () => (papersCache ??= fetch('/data/official/papers.json').then((r) => {
+const loadPapers = () => (papersCache ??= fetch(asset('data/official/papers.json')).then((r) => {
   if (!r.ok) throw new Error('papers')
   return r.json()
 }))
