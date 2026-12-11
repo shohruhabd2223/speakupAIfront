@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { ButtonLink, Icon } from '@/components/ui'
 import { LanguageSwitcher } from '@/components/layout/LanguageSwitcher'
 import { usePrefs } from '@/store/prefs'
+import { asset } from '@/lib/asset'
 
 export default function Landing() {
   const { t } = useTranslation()
@@ -31,7 +32,7 @@ export default function Landing() {
           <p className="muted small">{t('landing.safetyNote')}</p>
         </div>
         <div className="landing-art">
-          <img src="/images/studio.webp" alt={t('landing.imageAlt')} width={768} height={512} />
+          <img src={asset('images/studio.webp')} alt={t('landing.imageAlt')} width={768} height={512} />
           <div className="landing-bubble bubble-ai">
             <span className="ai-badge"><Icon name="sparkle" />AI</span>
             <p lang="en">Nice! “I have been there twice” is correct. Let’s practise the /θ/ in “think”.</p>
