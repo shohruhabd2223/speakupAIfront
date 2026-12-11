@@ -65,7 +65,7 @@ async function request<T>(path: string, options: RequestOptions = {}, retry = tr
   }
   let response: Response
   try {
-    response = await fetch(BASE + path, { method: options.method ?? (body ? 'POST' : 'GET'), headers, body, credentials: 'include' })
+    response = await fetch(BASE + path, { method: options.method ?? (body ? 'POST' : 'GET'), headers, body })
   } catch {
     throw new ApiError(0, 'network')
   }
@@ -105,8 +105,9 @@ async function freshAccess(): Promise<string> {
 
 function wsUrl(path: string) {
   const token = useSession.getState().session?.access ?? ''
-  const origin = location.origin.replace(/^http/, 'ws')
-  return `${origin}${WS_BASE}${path}?token=${encodeURIComponent(token)}`
+  // VITE_WS_BASE may be a full address (backend on another domain), otherwise this site's own
+  const base = /^wss?:\/\//.test(WS_BASE) ? WS_BASE : location.origin.replace(/^http/, 'ws') + WS_BASE
+  return `${base}${path}?token=${encodeURIComponent(token)}`
 }
 
 export const httpApi: SpeakUpApi = {
